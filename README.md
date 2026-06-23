@@ -2,6 +2,8 @@
 
 An interactive Excel dashboard developed to analyze billionaire wealth data using Microsoft Excel. The dashboard provides valuable insights through KPIs, Pivot Tables, Charts, and Slicers.
 
+<img width="617" height="251" alt="Billionairs dashboard" src="https://github.com/user-attachments/assets/11e4c72f-ac02-4623-a4a5-7d05cc9e909a" />
+
 ## 📊 Project Overview
 
 This project focuses on analyzing billionaire wealth, demographics, industries, and regional distribution. The dashboard allows users to interactively explore data and gain meaningful business insights.
